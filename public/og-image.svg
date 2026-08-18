@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#FDF6EA"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#D95C3B"/>
+
+  <rect x="140" y="240" width="920" height="60" rx="10" fill="#D95C3B"/>
+  <rect x="140" y="330" width="920" height="60" rx="10" fill="#3E8E7E"/>
+  <rect x="180" y="160" width="840" height="50" rx="25" fill="#E8B84B"/>
+
+  <text x="600" y="285" text-anchor="middle" font-family="'Trebuchet MS', 'Arial', sans-serif" font-weight="700" font-size="110" fill="#FDF6EA">Leksak</text>
+  <text x="600" y="375" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#FDF6EA" letter-spacing="10">WOODEN TOYS — COPENHAGEN</text>
+
+  <text x="600" y="480" text-anchor="middle" font-family="'Trebuchet MS', 'Arial', sans-serif" font-weight="700" font-size="32" fill="#2E2A20">Made for playing, not for shelves.</text>
+  <text x="600" y="525" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#9C937C" letter-spacing="3">SINCE 2013 · FSC WOOD · FREE REPAIRS FOREVER</text>
+</svg>

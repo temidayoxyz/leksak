@@ -1,0 +1,15 @@
+{
+  "name": "leksak",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Leksak — Wooden Toys, Copenhagen",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
