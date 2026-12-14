@@ -16,22 +16,36 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="page-home">
   <header class="site-header" id="siteHeader"></header>
 
   <main>
     <!-- 01 Hero -->
-    <section class="hero">
-      <div class="hero-media">
-        <img src="/img/hero-blocks.jpg" alt="Close-up of colorful wooden blocks with numbers" width="1800" height="1013" />
-      </div>
-      <div class="hero-copy container">
-        
+    <section class="hero hero--play">
+      <div class="hero-copy container play-copy">
         <h1>Made for <em>playing</em>,<br />not for shelves</h1>
         <p class="lede">Wooden toys, Nørrebro, Copenhagen, Est. 2013. Leksak makes wooden toys in a small workshop in Nørrebro. Blocks, cars, and stacking toys — sanded by hand, painted with safe paint, and built to be played with for years.</p>
         <div class="hero-actions">
           <a class="btn btn-solid" href="./toys.html">The toys</a>
           <a class="btn btn-ghost" href="#workshop">The workshop</a>
+        </div>
+      </div>
+      <div class="container play-table-wrap">
+        <div class="play-table" aria-label="Toys on the play table">
+          <div class="play-block play-block--gold" aria-hidden="true"></div>
+          <div class="play-block play-block--teal" aria-hidden="true"></div>
+          <div class="play-block play-block--red" aria-hidden="true"></div>
+          <figure class="play-tile play-tile-main">
+            <img src="/img/hero-blocks.jpg" alt="Close-up of colorful wooden blocks with numbers" width="1800" height="1013" />
+          </figure>
+          <a class="play-tile play-tile-blocks" href="./toys.html">
+            <img src="/img/blocks-natural.jpg" alt="A pile of natural wooden building blocks scattered on a wooden floor" loading="lazy" width="1400" height="2097" />
+            <span class="play-tile-cap"><span>Byggeklodser</span><span>DKK 349</span></span>
+          </a>
+          <a class="play-tile play-tile-stack" href="./toys.html">
+            <img src="/img/stacking-toy.jpg" alt="Brightly colored wooden stacking toy set on a wooden base" loading="lazy" width="1200" height="801" />
+            <span class="play-tile-cap"><span>Stableren</span><span>DKK 189</span></span>
+          </a>
         </div>
       </div>
     </section>
